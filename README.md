@@ -17,5 +17,5 @@ Currently Working On
 • Data Science Portfolio Projects
 
 Connect with me
-LinkedIn: (link)
+LinkedIn: https://www.linkedin.com/in/sonal-jeppu-rao/
 Email: sonalsrao26@gmail.com
